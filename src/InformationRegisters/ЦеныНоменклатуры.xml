@@ -157,7 +157,7 @@
 				</xr:StandardAttribute>
 			</StandardAttributes>
 			<InformationRegisterPeriodicity>Day</InformationRegisterPeriodicity>
-			<WriteMode>Independent</WriteMode>
+			<WriteMode>RecorderSubordinate</WriteMode>
 			<MainFilterOnPeriod>false</MainFilterOnPeriod>
 			<IncludeHelpInContents>false</IncludeHelpInContents>
 			<DataLockControlMode>Managed</DataLockControlMode>
