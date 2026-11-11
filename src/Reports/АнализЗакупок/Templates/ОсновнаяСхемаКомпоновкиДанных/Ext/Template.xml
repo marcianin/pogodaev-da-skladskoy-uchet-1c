@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml version='1.0' encoding='UTF-8'?>
 <DataCompositionSchema xmlns="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcscom="http://v8.1c.ru/8.1/data-composition-system/common" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
 	<dataSource>
 		<name>ИсточникДанных1</name>
@@ -73,7 +73,7 @@
 		</field>
 		<dataSource>ИсточникДанных1</dataSource>
 		<query>ВЫБРАТЬ
-	Закупки.Контрагент КАК Контрагент,
+	Поставщики.Ссылка КАК Контрагент,
 	Закупки.Договор КАК Договор,
 	Закупки.Номенклатура КАК Номенклатура,
 	СпрНоменклатура.Артикул КАК Артикул,
@@ -83,8 +83,9 @@
 	РегистрНакопления.Закупки.Обороты(&amp;НачалоПериода, &amp;КонецПериода, , ) КАК Закупки
 		ЛЕВОЕ СОЕДИНЕНИЕ Справочник.Номенклатура КАК СпрНоменклатура
 			ПО Закупки.Номенклатура = СпрНоменклатура.Ссылка
+ ЛЕВОЕ СОЕДИНЕНИЕ Справочник.Контрагенты КАК Поставщики ПО Закупки.Контрагент = Поставщики.Ссылка
 СГРУППИРОВАТЬ ПО
-	Закупки.Контрагент,
+	Поставщики.Ссылка,
 	Закупки.Договор,
 	Закупки.Номенклатура,
 	СпрНоменклатура.Артикул</query>

@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml version='1.0' encoding='UTF-8'?>
 <DataCompositionSchema xmlns="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcscom="http://v8.1c.ru/8.1/data-composition-system/common" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
 	<dataSource>
 		<name>ИсточникДанных1</name>
@@ -83,17 +83,17 @@
 	Партии.Партия КАК Партия,
 	Партии.Склад КАК Склад,
 	Партии.Партия.Дата КАК ДатаПартии,
-	Партии.Партия.Контрагент КАК Поставщик,
+	ВЫРАЗИТЬ(Партии.Партия КАК Документ.ПоступлениеТоваров).Контрагент КАК Поставщик,
 	СУММА(Партии.КоличествоОстаток) КАК КоличествоОстаток,
 	СУММА(Партии.СуммаОстаток) КАК СуммаОстаток
 ИЗ
-	РегистрНакопления.ПартииТоваров.Остатки(&amp;КонецПериода, ) КАК Партии
+	РегистрНакопления.ПартииТоваров.Остатки(&amp;Период, ) КАК Партии
 СГРУППИРОВАТЬ ПО
 	Партии.Номенклатура,
 	Партии.Партия,
 	Партии.Склад,
 	Партии.Партия.Дата,
-	Партии.Партия.Контрагент</query>
+	ВЫРАЗИТЬ(Партии.Партия КАК Документ.ПоступлениеТоваров).Контрагент</query>
 	</dataSet>
 	<totalField>
 		<dataPath>КоличествоОстаток</dataPath>
@@ -111,51 +111,10 @@
 				<v8:content>Остатки на дату</v8:content>
 			</v8:item>
 		</title>
-		<valueType>
-			<v8:Type>v8:StandardPeriod</v8:Type>
-		</valueType>
-		<value xsi:type="v8:StandardPeriod">
-			<v8:variant xsi:type="v8:StandardPeriodVariant">LastMonth</v8:variant>
-		</value>
+		<valueType><v8:Type>xs:dateTime</v8:Type></valueType><value xsi:type="xs:dateTime">2026-11-10T23:59:59</value>
 		<useRestriction>false</useRestriction>
 		<denyIncompleteValues>true</denyIncompleteValues>
 		<use>Always</use>
-	</parameter>
-	<parameter>
-		<name>НачалоПериода</name>
-		<title xsi:type="v8:LocalStringType">
-			<v8:item>
-				<v8:lang>ru</v8:lang>
-				<v8:content>Начало периода</v8:content>
-			</v8:item>
-		</title>
-		<valueType>
-			<v8:Type>xs:dateTime</v8:Type>
-			<v8:DateQualifiers>
-				<v8:DateFractions>DateTime</v8:DateFractions>
-			</v8:DateQualifiers>
-		</valueType>
-		<value xsi:type="xs:dateTime">0001-01-01T00:00:00</value>
-		<useRestriction>true</useRestriction>
-		<expression>&amp;Период.ДатаНачала</expression>
-	</parameter>
-	<parameter>
-		<name>КонецПериода</name>
-		<title xsi:type="v8:LocalStringType">
-			<v8:item>
-				<v8:lang>ru</v8:lang>
-				<v8:content>Конец периода</v8:content>
-			</v8:item>
-		</title>
-		<valueType>
-			<v8:Type>xs:dateTime</v8:Type>
-			<v8:DateQualifiers>
-				<v8:DateFractions>DateTime</v8:DateFractions>
-			</v8:DateQualifiers>
-		</valueType>
-		<value xsi:type="xs:dateTime">0001-01-01T00:00:00</value>
-		<useRestriction>true</useRestriction>
-		<expression>&amp;Период.ДатаОкончания</expression>
 	</parameter>
 	<settingsVariant>
 		<dcsset:name>Основной</dcsset:name>
@@ -203,9 +162,7 @@
 			<dcsset:dataParameters>
 				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
 					<dcscor:parameter>Период</dcscor:parameter>
-					<dcscor:value xsi:type="v8:StandardPeriod">
-						<v8:variant xsi:type="v8:StandardPeriodVariant">LastMonth</v8:variant>
-					</dcscor:value>
+					<dcscor:value xsi:type="xs:dateTime">2026-11-10T23:59:59</dcscor:value>
 					<dcsset:userSettingID>e0895a50-56b6-44ec-a0c7-a89c16760a24</dcsset:userSettingID>
 				</dcscor:item>
 			</dcsset:dataParameters>

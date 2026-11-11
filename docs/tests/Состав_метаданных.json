@@ -1,0 +1,36 @@
+{
+  "ПП_1.0": {
+    "Language": 1,
+    "Subsystem": 5,
+    "Role": 4,
+    "CommonModule": 3,
+    "Constant": 3,
+    "Catalog": 17,
+    "Document": 12,
+    "Enum": 4,
+    "Report": 6,
+    "DataProcessor": 2,
+    "InformationRegister": 2,
+    "AccumulationRegister": 4,
+    "BusinessProcess": 1,
+    "Task": 1,
+    "nonempty_bsl_lines": 925
+  },
+  "ВКР_1.1": {
+    "Language": 1,
+    "Subsystem": 5,
+    "Role": 4,
+    "CommonModule": 3,
+    "Constant": 3,
+    "Catalog": 17,
+    "Document": 12,
+    "Enum": 4,
+    "Report": 6,
+    "DataProcessor": 2,
+    "InformationRegister": 2,
+    "AccumulationRegister": 4,
+    "BusinessProcess": 1,
+    "Task": 1,
+    "nonempty_bsl_lines": 1054
+  }
+}

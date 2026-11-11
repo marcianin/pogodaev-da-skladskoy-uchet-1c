@@ -1,9 +1,9 @@
-﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml version='1.0' encoding='UTF-8'?>
 <Rights xmlns="http://v8.1c.ru/8.2/roles" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="Rights" version="2.20">
 	<setForNewObjects>false</setForNewObjects>
 	<setForAttributesByDefault>true</setForAttributesByDefault>
 	<independentRightsOfChildObjects>false</independentRightsOfChildObjects>
-	<object>
+	<object><name>Configuration.ПогодаевДАСкладскойУчет</name><right><name>SaveUserData</name><value>true</value></right><right><name>Output</name><value>true</value></right><right><name>ThickClient</name><value>true</value></right><right><name>ThinClient</name><value>true</value></right><right><name>MainWindowModeNormal</name><value>true</value></right></object><object>
 		<name>Report.ОстаткиТоваровНаСкладах</name>
 		<right>
 			<name>Use</name>
@@ -43,7 +43,7 @@
 			<name>InputByString</name>
 			<value>true</value>
 		</right>
-	</object>
+	<right><name>Insert</name><value>true</value></right><right><name>Update</name><value>true</value></right><right><name>Edit</name><value>true</value></right><right><name>InteractiveInsert</name><value>true</value></right><right><name>InteractiveStart</name><value>true</value></right></object>
 	<object>
 		<name>Catalog.НазначенияВыдачи</name>
 		<right>
@@ -74,15 +74,15 @@
 		</right>
 		<right>
 			<name>Insert</name>
-			<value>true</value>
+			<value>false</value>
 		</right>
 		<right>
 			<name>Update</name>
-			<value>true</value>
+			<value>false</value>
 		</right>
 		<right>
 			<name>Delete</name>
-			<value>true</value>
+			<value>false</value>
 		</right>
 		<right>
 			<name>View</name>
@@ -90,19 +90,19 @@
 		</right>
 		<right>
 			<name>InteractiveInsert</name>
-			<value>true</value>
+			<value>false</value>
 		</right>
 		<right>
 			<name>Edit</name>
-			<value>true</value>
+			<value>false</value>
 		</right>
 		<right>
 			<name>InteractiveSetDeletionMark</name>
-			<value>true</value>
+			<value>false</value>
 		</right>
 		<right>
 			<name>InteractiveClearDeletionMark</name>
-			<value>true</value>
+			<value>false</value>
 		</right>
 		<right>
 			<name>InputByString</name>
@@ -137,15 +137,15 @@
 		</right>
 		<right>
 			<name>Delete</name>
-			<value>true</value>
+			<value>false</value>
 		</right>
 		<right>
 			<name>Posting</name>
-			<value>true</value>
+			<value>false</value>
 		</right>
 		<right>
 			<name>UndoPosting</name>
-			<value>true</value>
+			<value>false</value>
 		</right>
 		<right>
 			<name>View</name>
@@ -169,19 +169,19 @@
 		</right>
 		<right>
 			<name>InteractivePosting</name>
-			<value>true</value>
+			<value>false</value>
 		</right>
 		<right>
 			<name>InteractivePostingRegular</name>
-			<value>true</value>
+			<value>false</value>
 		</right>
 		<right>
 			<name>InteractiveUndoPosting</name>
-			<value>true</value>
+			<value>false</value>
 		</right>
 		<right>
 			<name>InteractiveChangeOfPosted</name>
-			<value>true</value>
+			<value>false</value>
 		</right>
 		<right>
 			<name>InputByString</name>
@@ -233,4 +233,4 @@
 			<value>true</value>
 		</right>
 	</object>
-</Rights>
+<object><name>Catalog.БанковскиеСчета</name><right><name>Read</name><value>true</value></right><right><name>View</name><value>true</value></right><right><name>InputByString</name><value>true</value></right></object><object><name>Catalog.Валюты</name><right><name>Read</name><value>true</value></right><right><name>View</name><value>true</value></right><right><name>InputByString</name><value>true</value></right></object><object><name>Catalog.ДоговорыКонтрагентов</name><right><name>Read</name><value>true</value></right><right><name>View</name><value>true</value></right><right><name>InputByString</name><value>true</value></right></object><object><name>Catalog.Должности</name><right><name>Read</name><value>true</value></right><right><name>View</name><value>true</value></right><right><name>InputByString</name><value>true</value></right></object><object><name>Catalog.ЕдиницыИзмерения</name><right><name>Read</name><value>true</value></right><right><name>View</name><value>true</value></right><right><name>InputByString</name><value>true</value></right></object><object><name>Catalog.КонтактныеЛица</name><right><name>Read</name><value>true</value></right><right><name>View</name><value>true</value></right><right><name>InputByString</name><value>true</value></right></object><object><name>Catalog.Контрагенты</name><right><name>Read</name><value>true</value></right><right><name>View</name><value>true</value></right><right><name>InputByString</name><value>true</value></right></object><object><name>Catalog.НоменклатурныеГруппы</name><right><name>Read</name><value>true</value></right><right><name>View</name><value>true</value></right><right><name>InputByString</name><value>true</value></right></object><object><name>Catalog.Производители</name><right><name>Read</name><value>true</value></right><right><name>View</name><value>true</value></right><right><name>InputByString</name><value>true</value></right></object><object><name>Catalog.Склады</name><right><name>Read</name><value>true</value></right><right><name>View</name><value>true</value></right><right><name>InputByString</name><value>true</value></right></object><object><name>Catalog.Сотрудники</name><right><name>Read</name><value>true</value></right><right><name>View</name><value>true</value></right><right><name>InputByString</name><value>true</value></right></object><object><name>Catalog.СтавкиНДС</name><right><name>Read</name><value>true</value></right><right><name>View</name><value>true</value></right><right><name>InputByString</name><value>true</value></right></object><object><name>Catalog.ТипыЦен</name><right><name>Read</name><value>true</value></right><right><name>View</name><value>true</value></right><right><name>InputByString</name><value>true</value></right></object></Rights>
